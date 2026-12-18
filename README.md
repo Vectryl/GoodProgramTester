@@ -1,3 +1,9 @@
+***
+Roughly a year ago, my PC's boot drive died, and so my access to my original github account was gone.
+Luckily, I had a copy of this project in a thumb drive, to quickly transfer to my laptop every time I make a change (it's an old slow laptop, ended up being faster this wat).
+Needless to say, the repository's data was not included.
+***
+
 Disclamer:
  - Passing the tests on the application does NOT gurantee passing in the submit program.
 
